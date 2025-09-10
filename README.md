@@ -15,7 +15,8 @@ Focus areas: acne, eczema, pigmentation, melanoma, and other dermatological cond
 7. [DeepAcne](https://github.com/mattzhang/DeepAcne) – Acne classification and severity prediction.  
 8. [SkinLesionNet](https://github.com/xiaoyichen/SkinLesionNet) – CNN architecture for lesion classification.  
 9. [FaceSkinAI](https://github.com/faceskin-ai/faceskin) – AI models for facial skin condition analysis.  
-10. [dermnet-ai](https://github.com/jeremykawahara/dermnet) – Classifying diseases with the DermNet dataset.  
+10. [dermnet-ai](https://github.com/jeremykawahara/dermnet) – Classifying diseases with the DermNet dataset.
+11. [Skin Disease AI](https://github.com/NadavIs56/Skin_Disease_AI) - A Python-based computer vision and AI system for skin disease recognition and diagnosis.
 
 ---
 
@@ -71,7 +72,8 @@ Focus areas: acne, eczema, pigmentation, melanoma, and other dermatological cond
 7. Brinker, T. et al. *Deep learning outperformed 136 dermatologists in dermoscopic melanoma classification.* Eur J Cancer, 2019.  
 8. Tschandl, P. et al. *HAM10000 dataset: Multi-source dermatoscopic images.* Sci Data, 2018.  
 9. Goyal, M. et al. *AI in dermatology: Current trends and future directions.* JAAD, 2020.  
-10. Han, S. et al. *Facial skin disease classification using transfer learning.* IEEE Access, 2021.  
+10. Han, S. et al. *Facial skin disease classification using transfer learning.* IEEE Access, 2021.
+11. Nadav, I. et al. *Teledermatologist: Automated Diagnosis of Skin Diseases with Image Recognition*  IEEE Xplore, 2023
 
 ---
 
