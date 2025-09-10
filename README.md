@@ -76,7 +76,8 @@ Focus areas: acne, eczema, pigmentation, melanoma, and other dermatological cond
 ---
 
 ## 🤝 Contributing
-Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md) before submitting pull requests.  
+**Contributions welcome!  **  
+We welcome contributions to this repository! If you know of an open-source project or resource related to the AI technologies ON Skin Disease AI (Face Detection) listed above (or others we haven't included yet), please feel free to contribute by submitting a pull request or opening an issue with the details.
 
 ---
 
