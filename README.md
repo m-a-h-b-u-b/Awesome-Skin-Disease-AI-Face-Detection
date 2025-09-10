@@ -17,6 +17,7 @@ Focus areas: acne, eczema, pigmentation, melanoma, and other dermatological cond
 9. [FaceSkinAI](https://github.com/faceskin-ai/faceskin) – AI models for facial skin condition analysis.  
 10. [dermnet-ai](https://github.com/jeremykawahara/dermnet) – Classifying diseases with the DermNet dataset.
 11. [Skin Disease AI](https://github.com/NadavIs56/Skin_Disease_AI) - A Python-based computer vision and AI system for skin disease recognition and diagnosis.
+12. [Skin disease recognition](https://github.com/lqrhy3/skin-disease-recognition) - Acne and Dark Circles Detection 
 
 ---
 
